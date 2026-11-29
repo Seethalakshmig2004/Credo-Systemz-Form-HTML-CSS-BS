@@ -1,0 +1,181 @@
+
+/* General Styling */
+body {
+    margin: 0;
+    padding: 20px 0;
+    background-color: #fff5f5;
+    font-family: Arial, sans-serif;
+}
+
+.main-container {
+    background-color: white;
+}
+
+/* Brand Color */
+.brand-color {
+    color: rgb(230, 18, 18);
+}
+
+/* Logo */
+.logo-img {
+    height: 100px;
+    width: 100px;
+    object-fit: contain;
+    margin-right: 10px;
+}
+
+/* Left and Right Sections */
+.section1,
+.section2 {
+    min-width: 0;
+}
+
+/* Contact Image */
+.sec12 img {
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+}
+
+/* Contact Icons */
+.sec14 i {
+    border-radius: 50%;
+    background-color: rgb(240, 151, 151);
+    padding: 8px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+/* Message Logo */
+.msglogo {
+    display: inline-block;
+    background-color: rgb(252, 187, 187);
+    padding: 10px 40px;
+}
+
+/* Form Inputs */
+.form-control,
+.form-select {
+    padding: 10px;
+}
+
+/* Submit Button */
+.submit-btn {
+    background-color: rgb(241, 200, 200);
+}
+
+.submit-btn:hover {
+    background-color: rgb(240, 151, 151);
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 991px) {
+
+    .section1,
+    .section2 {
+        padding: 25px !important;
+    }
+
+    .sec13 {
+        margin: 20px !important;
+    }
+
+    .sec12 img {
+        height: auto;
+    }
+
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 576px) {
+
+    body {
+        padding: 10px 0;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    .section1,
+    .section2 {
+        padding: 15px !important;
+    }
+
+    /* Logo Alignment */
+    .sec11 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sec11 h1 {
+        font-size: 25px;
+    }
+
+    .logo-img {
+        margin-bottom: 10px;
+    }
+
+    /* Image */
+    .sec12 img {
+        height: auto;
+        width: 100%;
+    }
+
+    /* Conversation */
+    .sec13 {
+        margin: 20px 10px !important;
+    }
+
+    .sec13 h1 {
+        font-size: 25px;
+    }
+
+    .sec13 h5 {
+        font-size: 16px;
+    }
+
+    /* Contact Details */
+    .sec14 {
+        margin: 10px !important;
+    }
+
+    .sec14 p {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Message Logo */
+    .msglogo {
+        padding: 8px 25px;
+    }
+
+    /* Contact Form */
+    .section2 h1 {
+        font-size: 27px;
+    }
+
+    .section2 h5 {
+        font-size: 16px;
+    }
+
+    .form-control,
+    .form-select {
+        font-size: 14px;
+    }
+
+    /* Footer */
+    footer p {
+        font-size: 14px !important;
+    }
+
+}
